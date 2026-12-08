@@ -57,7 +57,7 @@ The objective was to understand and practically implement database availability 
                    └───────────────────────────────┘
 ```
 
-> **Note:** The standby is managed by Amazon RDS and is not used for read traffic. The diagram is a logical view of the Multi-AZ setup.
+
 
 ---
 
@@ -174,9 +174,11 @@ The screenshots below show the actual AWS console configuration and validation s
 
 **Before and after standby Availability Zone details**
 
+
 | Before | After |
 |---|---|
-| ![Before Multi-AZ standby zone details](screenshots/before-az.webp) | ![After Multi-AZ standby zone details](screenshots/after-az.webp) |
+| ![Before Multi-AZ configuration](screenshots/01-rds-single-az-before.webp) | ![After Multi-AZ configuration](screenshots/02-rds-multi-az-enabled.webp) |
+
 
 ![RDS MySQL instance details](screenshots/03-rds-mysql-instance.webp)
 
